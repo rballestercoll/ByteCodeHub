@@ -63,6 +63,23 @@ public class Java_if_else {
 
         if (n % 2 != 0) {
             System.out.println("Weird");
-        }else if (n % 2 == 0 && n % 3 == 0) {}
+        }else if (n % 2 == 0 && n >= 2 && n <= 5) {
+            System.out.println("Not Weird");
+        }else if (n % 2 == 0 && n >= 6 && n <= 20) {
+            System.out.println("Weird");
+        }else {
+            System.out.println("Not Weird");
+        }
     }
 }
+
+
+
+/*
+PRIMERAMENTE ABORDÉ ESTE EJERCICIO ACIENDOLO TODO SOBRE:
+IF...
+IF...
+IF...
+
+Sin embargo la forma correcta, tanto por diseño como por complejidad es mejor hacerlo como ha quedado
+ */
